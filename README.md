@@ -9,6 +9,7 @@
 Student at Udayana University.
 
 Mainly focused on **AI Agents**, especially **harness engineering**. Also learning cybersecurity and software development on the side (mostly driven by an interest in agentic coding).
+Daily driving Archlinux as a NORMAL GENERAL PERSON.
 
 ### Tooling
 
