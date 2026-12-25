@@ -2,7 +2,7 @@
 
 Student at Udayana University.
 
-Mainly focused on **AI Agents**, especially **harness engineering**. Also learning cybersecurity and software development on the side — mostly driven by an interest in agentic coding.
+Mainly focused on **AI Agents**, especially **harness engineering**. Also learning cybersecurity and software development on the side (mostly driven by an interest in agentic coding).
 
 ### Tooling
 
@@ -21,7 +21,7 @@ Mainly focused on **AI Agents**, especially **harness engineering**. Also learni
 
 ### Tinkerings
 
-Not attached to any single stack — mostly building and experimenting alongside agents.
+Not attached to any single stack (mostly building and experimenting alongside agents).
 
 `Nix` · `Python` · `TypeScript` · `JavaScript` · `Rust` · `C / C++` · `Java`
 
