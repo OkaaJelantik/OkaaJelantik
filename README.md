@@ -4,14 +4,20 @@ Student at Udayana University.
 
 Mainly focused on **AI Agents**, especially **harness engineering**. Also learning cybersecurity and software development on the side — mostly driven by an interest in agentic coding.
 
-### Setup
+### Tooling
 
-| | |
-| :--- | :--- |
-| **OS & WM** | Arch Linux, Sway, foot, zsh, tmux *(previously daily-drove NixOS)* |
-| **Editor & Agents** | Neovim, DeepSeek Harness, Antigravity, Claude Code |
-| **CLI** | ripgrep, fd, fzf, bat, eza, zoxide, yazi, lazygit, direnv, Podman |
-| **Security (learning)** | Ghidra, rizin, radare2, pwndbg, jadx, apktool, Frida, Wireshark, mitmproxy, binwalk |
+<p align="center">
+  <img src="https://cdn.simpleicons.org/archlinux" width="28" height="28" alt="Arch Linux" title="Arch Linux" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/nixos" width="28" height="28" alt="Nix" title="Nix" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/sway" width="28" height="28" alt="Sway" title="Sway" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/neovim" width="28" height="28" alt="Neovim" title="Neovim" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/tmux" width="28" height="28" alt="tmux" title="tmux" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/zsh" width="28" height="28" alt="Zsh" title="Zsh" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/git" width="28" height="28" alt="Git" title="Git" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/podman" width="28" height="28" alt="Podman" title="Podman" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/deepseek" width="28" height="28" alt="DeepSeek" title="DeepSeek" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/claude" width="28" height="28" alt="Claude" title="Claude" />
+</p>
 
 ### Tinkerings
 
