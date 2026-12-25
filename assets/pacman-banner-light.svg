@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 84" width="840" height="84" role="img" aria-label="Minimalist Pac-Man animated banner">
+  <defs>
+    <clipPath id="corridor">
+      <rect x="2" y="2" width="836" height="80" rx="9" />
+    </clipPath>
+  </defs>
+  <style>
+    @keyframes parade {
+      0% { transform: translateX(-40px); }
+      100% { transform: translateX(1040px); }
+    }
+    @keyframes chomp-top {
+      0%, 100% { transform: rotate(2deg); }
+      50% { transform: rotate(-34deg); }
+    }
+    @keyframes chomp-bottom {
+      0%, 100% { transform: rotate(-2deg); }
+      50% { transform: rotate(34deg); }
+    }
+    @keyframes ghost-bob {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-1.8px); }
+    }
+    @keyframes power-pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    .parade {
+      animation: parade 9s linear infinite;
+    }
+    .pac-top {
+      transform-origin: 0px 0px;
+      animation: chomp-top 0.32s ease-in-out infinite;
+    }
+    .pac-bottom {
+      transform-origin: 0px 0px;
+      animation: chomp-bottom 0.32s ease-in-out infinite;
+    }
+    .ghost-bob {
+      animation: ghost-bob 0.55s ease-in-out infinite;
+    }
+    .power-pulse {
+      animation: power-pulse 0.7s ease-in-out infinite;
+    }
+    
+@keyframes eat-p0 { 0%, 7.26% { opacity: 1; } 7.41%, 95% { opacity: 0; } 100% { opacity: 1; } } .p0 { animation: eat-p0 9s linear infinite; }    @keyframes eat-p1 { 0%, 10.96% { opacity: 1; } 11.11%, 95% { opacity: 0; } 100% { opacity: 1; } } .p1 { animation: eat-p1 9s linear infinite; }    @keyframes eat-p2 { 0%, 14.66% { opacity: 1; } 14.81%, 95% { opacity: 0; } 100% { opacity: 1; } } .p2 { animation: eat-p2 9s linear infinite; }    @keyframes eat-p3 { 0%, 18.37% { opacity: 1; } 18.52%, 95% { opacity: 0; } 100% { opacity: 1; } } .p3 { animation: eat-p3 9s linear infinite; }    @keyframes eat-p4 { 0%, 22.07% { opacity: 1; } 22.22%, 95% { opacity: 0; } 100% { opacity: 1; } } .p4 { animation: eat-p4 9s linear infinite; }    @keyframes eat-p5 { 0%, 25.78% { opacity: 1; } 25.93%, 95% { opacity: 0; } 100% { opacity: 1; } } .p5 { animation: eat-p5 9s linear infinite; }    @keyframes eat-p6 { 0%, 29.48% { opacity: 1; } 29.63%, 95% { opacity: 0; } 100% { opacity: 1; } } .p6 { animation: eat-p6 9s linear infinite; }    @keyframes eat-p7 { 0%, 33.18% { opacity: 1; } 33.33%, 95% { opacity: 0; } 100% { opacity: 1; } } .p7 { animation: eat-p7 9s linear infinite; }    @keyframes eat-p8 { 0%, 36.89% { opacity: 1; } 37.04%, 95% { opacity: 0; } 100% { opacity: 1; } } .p8 { animation: eat-p8 9s linear infinite; }    @keyframes eat-p9 { 0%, 40.59% { opacity: 1; } 40.74%, 95% { opacity: 0; } 100% { opacity: 1; } } .p9 { animation: eat-p9 9s linear infinite; }    @keyframes eat-p10 { 0%, 44.29% { opacity: 1; } 44.44%, 95% { opacity: 0; } 100% { opacity: 1; } } .p10 { animation: eat-p10 9s linear infinite; }    @keyframes eat-p11 { 0%, 48.00% { opacity: 1; } 48.15%, 95% { opacity: 0; } 100% { opacity: 1; } } .p11 { animation: eat-p11 9s linear infinite; }    @keyframes eat-p12 { 0%, 51.70% { opacity: 1; } 51.85%, 95% { opacity: 0; } 100% { opacity: 1; } } .p12 { animation: eat-p12 9s linear infinite; }    @keyframes eat-p13 { 0%, 55.41% { opacity: 1; } 55.56%, 95% { opacity: 0; } 100% { opacity: 1; } } .p13 { animation: eat-p13 9s linear infinite; }    @keyframes eat-p14 { 0%, 59.11% { opacity: 1; } 59.26%, 95% { opacity: 0; } 100% { opacity: 1; } } .p14 { animation: eat-p14 9s linear infinite; }    @keyframes eat-p15 { 0%, 62.81% { opacity: 1; } 62.96%, 95% { opacity: 0; } 100% { opacity: 1; } } .p15 { animation: eat-p15 9s linear infinite; }    @keyframes eat-p16 { 0%, 66.52% { opacity: 1; } 66.67%, 95% { opacity: 0; } 100% { opacity: 1; } } .p16 { animation: eat-p16 9s linear infinite; }    @keyframes eat-p17 { 0%, 70.22% { opacity: 1; } 70.37%, 95% { opacity: 0; } 100% { opacity: 1; } } .p17 { animation: eat-p17 9s linear infinite; }    @keyframes eat-p18 { 0%, 73.92% { opacity: 1; } 74.07%, 95% { opacity: 0; } 100% { opacity: 1; } } .p18 { animation: eat-p18 9s linear infinite; }    @keyframes eat-p19 { 0%, 77.63% { opacity: 1; } 77.78%, 95% { opacity: 0; } 100% { opacity: 1; } } .p19 { animation: eat-p19 9s linear infinite; }
+  </style>
+
+  <!-- Minimalist arcade frame -->
+  <rect x="1" y="1" width="838" height="82" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
+
+  <g clip-path="url(#corridor)">
+    <!-- Subtle Pac-Man warp corridor rails -->
+    <path d="M 0 14 L 840 14" stroke="#1d4ed8" stroke-width="1.6" stroke-opacity="0.7" />
+    <path d="M 0 18 L 840 18" stroke="#3b82f6" stroke-width="1" stroke-opacity="0.35" />
+    <path d="M 0 66 L 840 66" stroke="#3b82f6" stroke-width="1" stroke-opacity="0.35" />
+    <path d="M 0 70 L 840 70" stroke="#1d4ed8" stroke-width="1.6" stroke-opacity="0.7" />
+
+    <!-- Pellets -->
+    <rect class="p0" x="37.5" y="39.5" width="5" height="5" rx="1.2" fill="#d97706" />
+    <rect class="p1" x="77.5" y="39.5" width="5" height="5" rx="1.2" fill="#d97706" />
+    <rect class="p2" x="117.5" y="39.5" width="5" height="5" rx="1.2" fill="#d97706" />
+    <rect class="p3" x="157.5" y="39.5" width="5" height="5" rx="1.2" fill="#d97706" />
+    <rect class="p4" x="197.5" y="39.5" width="5" height="5" rx="1.2" fill="#d97706" />
+    <rect class="p5" x="237.5" y="39.5" width="5" height="5" rx="1.2" fill="#d97706" />
+    <rect class="p6" x="277.5" y="39.5" width="5" height="5" rx="1.2" fill="#d97706" />
+    <rect class="p7" x="317.5" y="39.5" width="5" height="5" rx="1.2" fill="#d97706" />
+    <rect class="p8" x="357.5" y="39.5" width="5" height="5" rx="1.2" fill="#d97706" />
+    <rect class="p9" x="397.5" y="39.5" width="5" height="5" rx="1.2" fill="#d97706" />
+    <rect class="p10" x="437.5" y="39.5" width="5" height="5" rx="1.2" fill="#d97706" />
+    <rect class="p11" x="477.5" y="39.5" width="5" height="5" rx="1.2" fill="#d97706" />
+    <rect class="p12" x="517.5" y="39.5" width="5" height="5" rx="1.2" fill="#d97706" />
+    <rect class="p13" x="557.5" y="39.5" width="5" height="5" rx="1.2" fill="#d97706" />
+    <rect class="p14" x="597.5" y="39.5" width="5" height="5" rx="1.2" fill="#d97706" />
+    <g class="p15"><circle class="power-pulse" cx="640" cy="42" r="5.5" fill="#ea580c" /></g>
+    <rect class="p16" x="677.5" y="39.5" width="5" height="5" rx="1.2" fill="#d97706" />
+    <rect class="p17" x="717.5" y="39.5" width="5" height="5" rx="1.2" fill="#d97706" />
+    <rect class="p18" x="757.5" y="39.5" width="5" height="5" rx="1.2" fill="#d97706" />
+    <rect class="p19" x="797.5" y="39.5" width="5" height="5" rx="1.2" fill="#d97706" />
+
+    <!-- Pac-Man & Ghosts parade -->
+    <g transform="translate(0, 42)">
+      <g class="parade">
+        <!-- Pac-Man -->
+        <g>
+          <path class="pac-top" d="M 0 0 L 13 0 A 13 13 0 0 0 -13 0 Z" fill="#f59e0b" />
+          <path class="pac-bottom" d="M 0 0 L -13 0 A 13 13 0 0 0 13 0 Z" fill="#f59e0b" />
+        </g>
+
+        <!-- Ghosts -->
+      <g transform="translate(-46, 0)">
+        <g class="ghost-bob" style="animation-delay: 0s;">
+          <path d="M -11 11 L -11 -2 A 11 11 0 0 1 11 -2 L 11 11 L 7.3 8 L 3.7 11 L 0 8 L -3.7 11 L -7.3 8 Z" fill="#ef4444" />
+          <ellipse cx="-3.6" cy="-2.5" rx="3.1" ry="3.8" fill="#ffffff" />
+          <ellipse cx="4.0" cy="-2.5" rx="3.1" ry="3.8" fill="#ffffff" />
+          <circle cx="-2.3" cy="-2.3" r="1.6" fill="#1e3a8a" />
+          <circle cx="5.3" cy="-2.3" r="1.6" fill="#1e3a8a" />
+        </g>
+      </g>
+      <g transform="translate(-82, 0)">
+        <g class="ghost-bob" style="animation-delay: 0.18s;">
+          <path d="M -11 11 L -11 -2 A 11 11 0 0 1 11 -2 L 11 11 L 7.3 8 L 3.7 11 L 0 8 L -3.7 11 L -7.3 8 Z" fill="#ec4899" />
+          <ellipse cx="-3.6" cy="-2.5" rx="3.1" ry="3.8" fill="#ffffff" />
+          <ellipse cx="4.0" cy="-2.5" rx="3.1" ry="3.8" fill="#ffffff" />
+          <circle cx="-2.3" cy="-2.3" r="1.6" fill="#1e3a8a" />
+          <circle cx="5.3" cy="-2.3" r="1.6" fill="#1e3a8a" />
+        </g>
+      </g>
+      <g transform="translate(-118, 0)">
+        <g class="ghost-bob" style="animation-delay: 0.36s;">
+          <path d="M -11 11 L -11 -2 A 11 11 0 0 1 11 -2 L 11 11 L 7.3 8 L 3.7 11 L 0 8 L -3.7 11 L -7.3 8 Z" fill="#06b6d4" />
+          <ellipse cx="-3.6" cy="-2.5" rx="3.1" ry="3.8" fill="#ffffff" />
+          <ellipse cx="4.0" cy="-2.5" rx="3.1" ry="3.8" fill="#ffffff" />
+          <circle cx="-2.3" cy="-2.3" r="1.6" fill="#1e3a8a" />
+          <circle cx="5.3" cy="-2.3" r="1.6" fill="#1e3a8a" />
+        </g>
+      </g>
+      <g transform="translate(-154, 0)">
+        <g class="ghost-bob" style="animation-delay: 0.54s;">
+          <path d="M -11 11 L -11 -2 A 11 11 0 0 1 11 -2 L 11 11 L 7.3 8 L 3.7 11 L 0 8 L -3.7 11 L -7.3 8 Z" fill="#f97316" />
+          <ellipse cx="-3.6" cy="-2.5" rx="3.1" ry="3.8" fill="#ffffff" />
+          <ellipse cx="4.0" cy="-2.5" rx="3.1" ry="3.8" fill="#ffffff" />
+          <circle cx="-2.3" cy="-2.3" r="1.6" fill="#1e3a8a" />
+          <circle cx="5.3" cy="-2.3" r="1.6" fill="#1e3a8a" />
+        </g>
+      </g>
+      </g>
+    </g>
+  </g>
+</svg>

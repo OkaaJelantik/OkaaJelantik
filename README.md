@@ -1,3 +1,9 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pacman-banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/pacman-banner-light.svg">
+  <img alt="Pac-Man animated banner" src="./assets/pacman-banner-dark.svg" width="100%">
+</picture>
+
 # Oka Jelantik
 
 Student at Udayana University.
@@ -32,13 +38,3 @@ Not attached to any single stack (mostly building and experimenting alongside ag
 ### Contact
 
 <!-- Add contact links here (e.g. Email, LinkedIn, Website) -->
-
----
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OkaaJelantik/OkaaJelantik/output/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OkaaJelantik/OkaaJelantik/output/pacman-contribution-graph.svg">
-    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/OkaaJelantik/OkaaJelantik/output/pacman-contribution-graph.svg">
-  </picture>
-</p>
